@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+
+  /* Brand Colors - Deep Indigo/Slate */
+  --color-brand-50: #f0fdfa;
+  /* Mint tint */
+  --color-brand-100: #ccfbf1;
+  --color-brand-500: #0f172a;
+  /* Slate 900 for primary actions */
+  --color-brand-600: #020617;
+
+  /* Functional Colors */
+  --color-success: #10b981;
+  --color-warning: #f59e0b;
+  --color-error: #ef4444;
+
+  /* Surface Colors - Warm/Neutral Greys */
+  --color-bg-main: #FAFAFA;
+  /* Very slightly warm off-white */
+  --color-bg-surface: #FFFFFF;
+  --color-bg-muted: #F4F4F5;
+  /* Zinc 100 */
+
+  /* Text Colors */
+  --color-text-primary: #18181B;
+  /* Zinc 900 */
+  --color-text-secondary: #52525B;
+  /* Zinc 600 */
+  --color-text-tertiary: #A1A1AA;
+  /* Zinc 400 */
+
+  /* Borders */
+  --color-border-subtle: #E4E4E7;
+  /* Zinc 200 */
+  --color-border-focus: #18181B;
+}
+
+@layer base {
+  body {
+    @apply bg-bg-main text-text-primary antialiased;
+    font-family: var(--font-sans);
+  }
+
+  /* Custom Scrollbar for a cleaner feel */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-zinc-300 rounded-full hover:bg-zinc-400;
+  }
+}
